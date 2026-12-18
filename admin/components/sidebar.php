@@ -32,7 +32,7 @@
       <span class="nav-icon"><i class="bi bi-camera-reels"></i></i></span>
       <span class="nav-text">Portfolio</span>
     </a>
-  </nav>
+  </nav> 
 
   <div class="sidebar-user">
     <img class="avatar-img avatar-md sidebar-user-avatar" src="asset/img/6b14e3356384c.jpeg" alt="Admin NOVIA">
